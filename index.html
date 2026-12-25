@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <meta name="theme-color" content="#101010" />
+  <title>数字风暴 DIGITAL STORM</title>
+  <style>
+    html, body { margin: 0; padding: 0; height: 100%; background: #101010; overflow: hidden; }
+    body { display: flex; align-items: center; justify-content: center; -webkit-tap-highlight-color: transparent; }
+    #stage { position: relative; width: 100vw; max-width: 480px; height: 100vh; height: 100dvh; background: #101010; touch-action: none; }
+    #game { display: block; width: 100%; height: 100%; touch-action: none; user-select: none; -webkit-user-select: none; }
+  </style>
+</head>
+<body>
+  <div id="stage"><canvas id="game"></canvas></div>
+  <script src="./app.js"></script>
+</body>
+</html>

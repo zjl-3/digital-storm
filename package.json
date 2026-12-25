@@ -1,0 +1,21 @@
+{
+  "name": "digital-storm",
+  "version": "1.0.0",
+  "private": true,
+  "description": "数字风暴（DIGITAL STORM）— 面向抖音小游戏平台的数字华容道竞技游戏（TypeScript + Canvas）",
+  "type": "module",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "build": "node scripts/build.mjs all",
+    "build:web": "node scripts/build.mjs web",
+    "build:douyin": "node scripts/build.mjs douyin",
+    "test": "node scripts/run-tests.mjs",
+    "dev": "node scripts/build.mjs web && node scripts/server.mjs",
+    "verify": "npm run typecheck && npm test && npm run build"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "esbuild": "^0.24.2",
+    "typescript": "^5.7.2"
+  }
+}

@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.test-build/
+*.log
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+.shots/
+.shots/
