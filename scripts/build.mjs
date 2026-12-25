@@ -22,7 +22,9 @@ async function buildWeb() {
   await mkdir(outDir, { recursive: true });
   await build({ ...common, outfile: resolve(outDir, 'app.js') });
   await copyFile(resolve(root, 'index.html'), resolve(outDir, 'index.html'));
-  console.log('[build] web  -> dist/web');
+  // GitHub Pages 直接以 main 分支根目录发布：同步一份构建产物到仓库根，index.html 通过 ./app.js 加载。
+  await copyFile(resolve(outDir, 'app.js'), resolve(root, 'app.js'));
+  console.log('[build] web  -> dist/web（已同步根目录 app.js 供 GitHub Pages 使用）');
 }
 
 async function buildDouyin() {
